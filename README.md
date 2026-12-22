@@ -45,5 +45,5 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/natalis-benitez-batista-22876536a"><img src="./assets/btn-linkedin.svg" width="100%" alt="Conectemos en LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/natalis-benitez-batista-22876536a"><img src="./assets/btn-linkedin.svg" width="100%" alt="LinkedIn"/></a>
 </p>
