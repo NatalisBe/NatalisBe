@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://tiktime.co"><img src="./assets/tiktime.svg" width="100%" alt="Tiktime: reservas y filas virtuales en tiempo real. Los clientes escanean un QR y siguen su turno desde el celular. tiktime.co"/></a>
+  <a href="https://tiktime.co"><img src="./assets/tiktime.svg" width="100%" alt="Tiktime: reservas y filas virtuales en tiempo real. Los clientes escanean un QR y siguen su turno desde el celular. Abrir Tiktime"/></a>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.dailyhumano.com"><img src="./assets/daily-humano.svg" width="100%" alt="Daily Humano: IA para equipos más humanos, ayuda a detectar bloqueos y carga mental y operativa. dailyhumano.com"/></a>
+  <a href="https://www.dailyhumano.com"><img src="./assets/daily-humano.svg" width="100%" alt="Daily Humano: IA para equipos más humanos, ayuda a detectar bloqueos y carga mental y operativa. Abrir Daily Humano"/></a>
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/titulo-lab.svg" width="100%" alt="En el laboratorio: mi lado de ingeniera electrónica"/>
+  <img src="./assets/titulo-lab.svg" width="100%" alt="En el laboratorio: proyectos en grupo con compañeros de mi carrera"/>
 </p>
 
 <p align="center">
@@ -45,6 +45,5 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/natalis-benitez-batista-22876536a"><img src="./assets/btn-linkedin.svg" width="49%" alt="LinkedIn"/></a>
-  <a href="mailto:natalyb238@gmail.com"><img src="./assets/btn-email.svg" width="49%" alt="Escríbeme"/></a>
+  <a href="https://www.linkedin.com/in/natalis-benitez-batista-22876536a"><img src="./assets/btn-linkedin.svg" width="100%" alt="Conectemos en LinkedIn"/></a>
 </p>
